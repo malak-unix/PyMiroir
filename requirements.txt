@@ -1,0 +1,4 @@
+streamlit==1.68.0
+ruff==0.17.7
+google-genai==3.9.0
+pydantic>=2.10,<3
